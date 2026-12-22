@@ -2,7 +2,7 @@
   <img src="docs/banner.png" alt="pupboardboard: a blurred screenshot of the dashboard with the name pupboardboard written over it, because pupboard was already taken by me" width="100%">
   <br>
   <a href="https://github.com/puppygirlzone/pupboardboard/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/puppygirlzone/pupboardboard?style=for-the-badge&logo=github&labelColor=363a4f&color=f5bde6"></a>
-  <img alt="Licence: GPL v3" src="https://img.shields.io/badge/Licence-GPL%20v3-c6a0f6?style=for-the-badge&labelColor=363a4f">
+  <img alt="Licence: MIT + NO CLAUDE" src="https://img.shields.io/badge/Licence-MIT%20%2B%20NO%20CLAUDE-c6a0f6?style=for-the-badge&labelColor=363a4f">
   <img alt="Docker image for amd64 and arm64" src="https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-7eb8e2?style=for-the-badge&logo=docker&logoColor=white&labelColor=363a4f">
 </div>
 
@@ -131,7 +131,7 @@ Run `npm test` before and after any change. To make a release, push a tag (`git 
 
 ## Credits and licence
 
-pupboard is free software under the [GNU GPL v3 or later](LICENSE).
+pupboard is under the [MIT + NO CLAUDE license](LICENSE). Everyone else can use it the way they would use MIT. Anthropic cannot. Releases before this one stay GPL v3 or later.
 
 It bundles [Monoid](https://github.com/larsenwork/monoid) (MIT / SIL OFL) and [anime.js](https://animejs.com/) (MIT). The download zips include [Node.js](https://nodejs.org) (MIT). Game deals come from [GamerPower](https://www.gamerpower.com), [CheapShark](https://www.cheapshark.com), Steam, GOG and Epic, with exchange rates from [Frankfurter](https://frankfurter.dev). Cover art for ListenBrainz plays comes from the [Cover Art Archive](https://coverartarchive.org).
 

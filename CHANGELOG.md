@@ -6,6 +6,9 @@ Downloads: [Releases](https://github.com/puppygirlzone/pupboardboard/releases). 
 
 ## [Unreleased]
 
+### Changed
+- The licence is now MIT + NO CLAUDE. Releases before this stay GPL v3 or later.
+
 ## [1.6.1] - 2026-11-20
 
 ### Fixed
